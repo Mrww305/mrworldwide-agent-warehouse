@@ -1,0 +1,6 @@
+{
+  "name": "MrWorldwide",
+  "description": "AI Multi-Agent workspace for e-commerce, design, website building, sourcing, and global business operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
