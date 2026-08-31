@@ -23,6 +23,7 @@ interface WarehouseHeaderProps {
   onTogglePause: () => void;
   onEmergencyKill: () => void;
   onOpenMarketplace: () => void;
+  onOpenAgencyHub: () => void;
   onOpenAccessMatrix: () => void;
   selectedLanguage: string;
   onChangeLanguage: (lang: string) => void;
@@ -38,6 +39,7 @@ export const WarehouseHeader: React.FC<WarehouseHeaderProps> = ({
   onTogglePause,
   onEmergencyKill,
   onOpenMarketplace,
+  onOpenAgencyHub,
   onOpenAccessMatrix,
   selectedLanguage,
   onChangeLanguage,
@@ -122,6 +124,16 @@ export const WarehouseHeader: React.FC<WarehouseHeaderProps> = ({
         >
           {isPaused ? <Play className="w-3 h-3 fill-current" /> : <Pause className="w-3 h-3" />}
           <span className="hidden sm:inline">{isPaused ? 'Resume Warehouse' : 'Pause Loop'}</span>
+        </button>
+
+        {/* Agency Agents Hub Button */}
+        <button
+          onClick={onOpenAgencyHub}
+          className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white text-xs font-bold shadow-md shadow-indigo-950/50 transition border border-indigo-400/30"
+          title="Import & Select Agents from msitarzewski/agency-agents"
+        >
+          <Sparkles className="w-3.5 h-3.5 text-amber-300" />
+          <span className="hidden sm:inline">Agency Agents Hub</span>
         </button>
 
         {/* Global Emergency Terminate */}

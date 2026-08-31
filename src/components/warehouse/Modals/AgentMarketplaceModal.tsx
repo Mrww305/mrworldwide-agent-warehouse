@@ -6,6 +6,7 @@ interface AgentMarketplaceModalProps {
   isOpen: boolean;
   onClose: () => void;
   onDeployAgent: (template: Partial<Agent>) => void;
+  onOpenAgencyHub?: () => void;
 }
 
 const MARKETPLACE_TEMPLATES: Array<Partial<Agent> & { category: string; author: string }> = [
@@ -100,11 +101,13 @@ const MARKETPLACE_TEMPLATES: Array<Partial<Agent> & { category: string; author: 
 export const AgentMarketplaceModal: React.FC<AgentMarketplaceModalProps> = ({
   isOpen,
   onClose,
-  onDeployAgent
+  onDeployAgent,
+  onOpenAgencyHub
 }) => {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [deployedNames, setDeployedNames] = useState<string[]>([]);
+  const [deployNotification, setDeployNotification] = useState<string | null>(null);
 
   if (!isOpen) return null;
 
@@ -119,8 +122,10 @@ export const AgentMarketplaceModal: React.FC<AgentMarketplaceModalProps> = ({
 
   const handleDeploy = (tpl: Partial<Agent>) => {
     if (tpl.name) {
-      setDeployedNames(prev => [...prev, tpl.name!]);
+      setDeployedNames(prev => Array.from(new Set([...prev, tpl.name!])));
       onDeployAgent(tpl);
+      setDeployNotification(`⚡ ${tpl.name} deployed to Warehouse Roster and activated!`);
+      setTimeout(() => setDeployNotification(null), 4000);
     }
   };
 
@@ -150,6 +155,53 @@ export const AgentMarketplaceModal: React.FC<AgentMarketplaceModalProps> = ({
             ✕
           </button>
         </div>
+
+        {/* Deploy feedback toast banner */}
+        {deployNotification && (
+          <div className="bg-emerald-950/90 border border-emerald-500/50 rounded-xl px-4 py-2.5 flex items-center justify-between gap-3 text-xs text-emerald-200 shadow-lg shadow-emerald-950/40 animate-in fade-in slide-in-from-top-2">
+            <div className="flex items-center gap-2 font-medium">
+              <Check className="w-4 h-4 text-emerald-400 flex-shrink-0" />
+              <span>{deployNotification}</span>
+            </div>
+            <button
+              onClick={onClose}
+              className="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px] transition whitespace-nowrap"
+            >
+              Open Active Agent in Terminal →
+            </button>
+          </div>
+        )}
+
+        {/* Agency Agents Repo Highlight Banner */}
+        {onOpenAgencyHub && (
+          <div className="bg-gradient-to-r from-indigo-950 via-slate-900 to-purple-950 border border-indigo-500/40 rounded-2xl p-4 flex items-center justify-between gap-4 shadow-lg shadow-indigo-950/40">
+            <div className="flex items-center gap-3">
+              <div className="p-2.5 rounded-xl bg-indigo-600 text-white shadow-md">
+                <Sparkles className="w-5 h-5 text-amber-300" />
+              </div>
+              <div>
+                <h4 className="text-xs font-bold text-white flex items-center gap-1.5">
+                  <span>msitarzewski/agency-agents Integrated Hub</span>
+                  <span className="text-[10px] px-2 py-0.2 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                    20+ Personas
+                  </span>
+                </h4>
+                <p className="text-[11px] text-slate-300">
+                  Select and import specialized agents with AI requirement auto-matching, live GitHub fetch, and division filters.
+                </p>
+              </div>
+            </div>
+            <button
+              onClick={() => {
+                onClose();
+                onOpenAgencyHub();
+              }}
+              className="px-3.5 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl text-xs font-bold whitespace-nowrap shadow-md shadow-indigo-900/30 transition flex items-center gap-1.5"
+            >
+              Open Agency Hub
+            </button>
+          </div>
+        )}
 
         {/* Search & Filter Bar */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3">

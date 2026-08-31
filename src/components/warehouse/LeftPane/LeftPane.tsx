@@ -27,6 +27,7 @@ interface LeftPaneProps {
   onAddKnowledgeItem: (item: Partial<KnowledgeItem>) => void;
   tools: ToolItem[];
   onOpenMarketplace: () => void;
+  onOpenAgencyHub: () => void;
   onOpenAccessMatrix: () => void;
 }
 
@@ -42,6 +43,7 @@ export const LeftPane: React.FC<LeftPaneProps> = ({
   onAddKnowledgeItem,
   tools,
   onOpenMarketplace,
+  onOpenAgencyHub,
   onOpenAccessMatrix
 }) => {
   const [activeTab, setActiveTab] = useState<'roster' | 'vault' | 'knowledge' | 'tools'>('roster');
@@ -63,6 +65,13 @@ export const LeftPane: React.FC<LeftPaneProps> = ({
             <span className="text-xs font-bold uppercase tracking-wider text-slate-300">Warehouse Assets</span>
           </div>
           <div className="flex items-center gap-1.5">
+            <button
+              onClick={onOpenAgencyHub}
+              className="p-1 text-slate-400 hover:text-amber-400 hover:bg-slate-800 rounded-lg transition"
+              title="Agency Agents Hub (msitarzewski/agency-agents)"
+            >
+              <Zap className="w-3.5 h-3.5 text-amber-400" />
+            </button>
             <button
               onClick={onOpenMarketplace}
               className="p-1 text-slate-400 hover:text-indigo-400 hover:bg-slate-800 rounded-lg transition"
@@ -110,6 +119,7 @@ export const LeftPane: React.FC<LeftPaneProps> = ({
             selectedAgentId={selectedAgentId}
             onSelectAgent={onSelectAgent}
             onOpenMarketplace={onOpenMarketplace}
+            onOpenAgencyHub={onOpenAgencyHub}
           />
         )}
         {activeTab === 'vault' && (

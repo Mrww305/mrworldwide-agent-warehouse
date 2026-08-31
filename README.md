@@ -442,6 +442,35 @@ npm start
 
 ---
 
+## ⚡ Agency Agents Integration (`msitarzewski/agency-agents`)
+
+MrWorldwide Agent Warehouse seamlessly integrates the open-source [agency-agents](https://github.com/msitarzewski/agency-agents) repository, expanding your operational team with 20+ specialized domain agents.
+
+### Key Capabilities:
+1. **AI Requirement Matcher**:
+   - Provide a natural language description of your project or task (e.g., *"I need to build an iOS app with SwiftUI and StoreKit subscriptions"*).
+   - Real-time scoring ranks agents by relevance (65%-99% match), provides explicit rationale, and allows one-click **Deploy Team Bundle**.
+
+2. **Division Catalog**:
+   - Filter personas across 8 enterprise divisions: **Engineering & Architecture**, **Design & Creative**, **Marketing & Growth**, **Product & Project**, **QA & Testing**, **Security & Governance**, **Finance & Venture**, and **Specialized & Emerging**.
+   - Inspect full markdown system prompts and Model Context Protocol (MCP) tool bindings before deploying.
+
+3. **Custom GitHub & Raw Markdown Parser**:
+   - Import any agent markdown file directly by repository path (e.g., `engineering/frontend-developer.md`) or raw GitHub URL.
+   - Paste raw markdown blueprints with live parsing into active warehouse agents.
+
+### Agency Agents API Endpoints:
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/api/agency-agents/divisions` | Retrieve division categories with active persona counts. |
+| `GET` | `/api/agency-agents/catalog` | Filter and search all agency blueprints. |
+| `GET` | `/api/agency-agents/agent/:id` | Fetch single blueprint and system prompt. |
+| `POST` | `/api/agency-agents/recommend` | AI semantic matcher scoring blueprints against project requirements. |
+| `POST` | `/api/agency-agents/import` | Mount and register agent(s) into live warehouse session & system prompts. |
+| `POST` | `/api/agency-agents/fetch-remote` | Live fetch from GitHub or parse custom markdown. |
+
+---
+
 ## 🛡️ Zero-Trust Access Control (RBAC) Matrix
 
 MrWorldwide enforces a strict role-based access matrix preventing unauthorized tool invocations:

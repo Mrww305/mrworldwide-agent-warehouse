@@ -29,6 +29,7 @@ interface AgentRosterProps {
   selectedAgentId: string;
   onSelectAgent: (agentId: string) => void;
   onOpenMarketplace: () => void;
+  onOpenAgencyHub?: () => void;
 }
 
 const ICON_MAP: Record<string, React.ReactNode> = {
@@ -50,7 +51,8 @@ export const AgentRoster: React.FC<AgentRosterProps> = ({
   agents,
   selectedAgentId,
   onSelectAgent,
-  onOpenMarketplace
+  onOpenMarketplace,
+  onOpenAgencyHub
 }) => {
   const [searchTerm, setSearchTerm] = useState('');
   const [statusFilter, setStatusFilter] = useState<string>('All');
@@ -200,14 +202,25 @@ export const AgentRoster: React.FC<AgentRosterProps> = ({
         })}
       </div>
 
-      {/* Deploy Agent button */}
-      <button
-        onClick={onOpenMarketplace}
-        className="w-full py-2 px-3 rounded-xl bg-slate-900 border border-slate-700 hover:border-slate-600 text-xs text-slate-300 hover:text-white font-semibold flex items-center justify-center gap-1.5 transition"
-      >
-        <Zap className="w-3.5 h-3.5 text-amber-400" />
-        Browse Agent Marketplace
-      </button>
+      {/* Agency Agents Hub & Deploy Agent buttons */}
+      <div className="space-y-1.5 pt-1">
+        {onOpenAgencyHub && (
+          <button
+            onClick={onOpenAgencyHub}
+            className="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-indigo-900/90 to-purple-900/90 border border-indigo-700/80 hover:border-indigo-500 text-xs text-white font-bold flex items-center justify-center gap-1.5 shadow-md shadow-indigo-950/40 transition"
+          >
+            <Bot className="w-3.5 h-3.5 text-amber-300" />
+            Agency Agents Hub (149k ★)
+          </button>
+        )}
+        <button
+          onClick={onOpenMarketplace}
+          className="w-full py-1.5 px-3 rounded-xl bg-slate-900 border border-slate-700 hover:border-slate-600 text-xs text-slate-300 hover:text-white font-semibold flex items-center justify-center gap-1.5 transition"
+        >
+          <Zap className="w-3.5 h-3.5 text-amber-400" />
+          Browse Agent Marketplace
+        </button>
+      </div>
     </div>
   );
 };
