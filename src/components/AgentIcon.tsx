@@ -8,7 +8,13 @@ import {
   Truck,
   Sparkles,
   Zap,
-  Briefcase
+  Briefcase,
+  Terminal,
+  TrendingUp,
+  Kanban,
+  Feather,
+  Scale,
+  Server
 } from 'lucide-react';
 
 interface AgentIconProps {
@@ -42,6 +48,18 @@ export const AgentIcon: React.FC<AgentIconProps> = ({ name, className = "w-6 h-6
     case 'sourcing':
     case 'fa-truck-fast':
       return <Truck className={className} />;
+    case 'Terminal':
+      return <Terminal className={className} />;
+    case 'TrendingUp':
+      return <TrendingUp className={className} />;
+    case 'Kanban':
+      return <Kanban className={className} />;
+    case 'Feather':
+      return <Feather className={className} />;
+    case 'Scale':
+      return <Scale className={className} />;
+    case 'Server':
+      return <Server className={className} />;
     case 'Zap':
       return <Zap className={className} />;
     case 'Sparkles':

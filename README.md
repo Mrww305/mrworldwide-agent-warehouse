@@ -1,246 +1,477 @@
-# MrWorldwide 🌐 — Autonomous AI Multi-Agent Workspace & Operations Hub
+# MrWorldwide 🌐 — Enterprise Multi-Agent Warehouse & Autonomous Operations Hub
 
-> **Empowering global commerce, creative design, DTC storefronts, site architecture, and supply-chain logistics through specialized AI intelligence.**
+> **A high-concurrency, three-pane operational platform orchestrating domain-specialized AI agents, live MCP tool bindings, sandboxed artifact execution, visual workflow pipelines, and human-in-the-loop (HITL) governance.**
 
-[![Gemini Powered](https://img.shields.io/badge/AI%20Engine-Gemini%203.7%20Flash-blue.svg)](https://deepmind.google/technologies/gemini/)
-[![TypeScript](https://img.shields.io/badge/Language-TypeScript%205.8-3178C6.svg)](https://www.typescriptlang.org/)
-[![React 19](https://img.shields.io/badge/Frontend-React%2019%20%2B%20Tailwind%20CSS-61DAFB.svg)](https://react.dev/)
-[![Express](https://img.shields.io/badge/Backend-Express%20Fast%20Service-black.svg)](https://expressjs.com/)
+[![AI Engine](https://img.shields.io/badge/AI%20Engine-Gemini%203.7%20Flash%20%2B%203.6-4285F4.svg)](https://deepmind.google/technologies/gemini/)
+[![Frontend](https://img.shields.io/badge/Frontend-React%2019%20%2B%20Tailwind%20v4-61DAFB.svg)](https://react.dev/)
+[![Backend](https://img.shields.io/badge/Backend-Express%20Fast%20Service%20(Node%2022)-000000.svg)](https://expressjs.com/)
+[![Language](https://img.shields.io/badge/TypeScript-5.8-3178C6.svg)](https://www.typescriptlang.org/)
+[![Architecture](https://img.shields.io/badge/Architecture-Three--Pane%20Spatial%20UI-10B981.svg)](#-three-pane-spatial-architecture)
+[![Governance](https://img.shields.io/badge/Security-Zero--Trust%20RBAC%20%2B%20HITL-EF4444.svg)](#-human-in-the-loop-hitl-governance--security)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green.svg)](LICENSE)
 
 ---
 
 ## 📌 Table of Contents
-- [Executive Overview](#-executive-overview)
-- [Multi-Agent Roster](#-multi-agent-roster)
-- [Key Architectural Features](#-key-architectural-features)
-- [Backend Fast Services & Active Debug Operations](#-backend-fast-services--active-debug-operations)
-- [Technology Stack](#-technology-stack)
-- [Getting Started & Local Setup](#-getting-started--local-setup)
-- [API Reference & Telemetry Endpoints](#-api-reference--telemetry-endpoints)
-- [SEO & AI Search Optimization (GEO) Structured Data](#-seo--ai-search-optimization-geo-structured-data)
-- [Comprehensive FAQ](#-comprehensive-faq)
-- [Security & Data Privacy](#-security--data-privacy)
+
+1. [Executive Overview](#-executive-overview)
+2. [Three-Pane Spatial Architecture](#-three-pane-spatial-architecture)
+3. [Domain-Specialized Agent Roster](#-domain-specialized-agent-roster)
+4. [Step-by-Step Quickstart & Installation](#-step-by-step-quickstart--installation)
+5. [Step-by-Step Operational Walkthrough](#-step-by-step-operational-walkthrough)
+   - [Step 1: Selecting an Agent or Enabling Ensemble Broadcast](#step-1-selecting-an-agent-or-enabling-ensemble-broadcast)
+   - [Step 2: Attaching Knowledge Context & Tool Invocation](#step-2-attaching-knowledge-context--tool-invocation)
+   - [Step 3: Monitoring Real-Time Cognitive Telemetry & CoT](#step-3-monitoring-real-time-cognitive-telemetry--cot)
+   - [Step 4: Executing Multi-Step Pipelines on the Workflow Canvas](#step-4-executing-multi-step-pipelines-on-the-workflow-canvas)
+   - [Step 5: Sandboxed Artifact Rendering & Code Export](#step-5-sandboxed-artifact-rendering--code-export)
+   - [Step 6: Handling High-Risk Operations via HITL Approvals](#step-6-handling-high-risk-operations-via-hitl-approvals)
+6. [Comprehensive Step-by-Step FAQ](#-comprehensive-step-by-step-faq)
+   - [Part 1: Setup, Configuration & API Keys](#part-1-setup-configuration--api-keys)
+   - [Part 2: Multi-Agent Orchestration & Ensemble Mode](#part-2-multi-agent-orchestration--ensemble-mode)
+   - [Part 3: Tool Registry, MCP Connectors & Vector Memory](#part-3-tool-registry-mcp-connectors--vector-memory)
+   - [Part 4: Human-in-the-Loop (HITL) Governance & Security](#part-4-human-in-the-loop-hitl-governance--security)
+   - [Part 5: Workflow Canvas & Multi-Stage Pipelines](#part-5-workflow-canvas--multi-stage-pipelines)
+   - [Part 6: Gemini Reasoning Models, Streaming & Cascades](#part-6-gemini-reasoning-models-streaming--cascades)
+   - [Part 7: Performance Benchmarks, Troubleshooting & Diagnostics](#part-7-performance-benchmarks-troubleshooting--diagnostics)
+7. [API Specification & Telemetry Endpoints](#-api-specification--telemetry-endpoints)
+8. [Zero-Trust Access Control (RBAC) Matrix](#-zero-trust-access-control-rbac-matrix)
+9. [Troubleshooting & Error Resolution](#-troubleshooting--error-resolution)
 
 ---
 
 ## 🚀 Executive Overview
 
-**MrWorldwide** is a unified multi-agent operating system engineered for entrepreneurs, cross-border traders, dropshippers, web creators, and enterprise operators. Rather than relying on generic chatbots, MrWorldwide routes tasks to **6 domain-specialized AI Agents** with deep system instructions, context persistence, responsive UI rendering, and built-in failover capabilities.
+**MrWorldwide Agent Warehouse** is an industrial-grade multi-agent operations hub engineered for cross-border e-commerce, software engineering, supply chain logistics, creative design, and corporate strategy.
 
-### Why MrWorldwide?
-- **Domain-Specific Mastery**: Dedicated agents tailored for Alibaba B2B trade, Shopify DTC stores, factory sourcing, code architecture, creative design, and corporate strategy.
-- **Zero-Downtime Fast Engine**: Auto-cascading failover across Google Gemini models (`gemini-3.7-flash` ➔ `gemini-3.6-flash`) and a local fallback persona engine.
-- **Live Operations & Telemetry**: Integrated real-time debug console tracking execution latency, estimated token usage, request logs, and runtime configurations.
-- **Mobile & Studio Frame Flexibility**: Responsive mobile viewport simulation or expandable full-studio dashboard.
+Instead of treating AI as an isolated single-prompt chatbot, MrWorldwide organizes intelligence into a coordinated **Warehouse of 12 Domain-Specialized Agents**. Each agent possesses dedicated system instructions, strict tool permissions, vector memory embeddings, independent conversational state, and real-time cognitive streaming capabilities.
 
----
-
-## 🤖 Multi-Agent Roster
-
-| Agent | Domain Badge | Core Capabilities | Primary Use Cases |
-| :--- | :--- | :--- | :--- |
-| **Accio Assistant** | `Operations` | Executive briefs, B2B proposals, data synthesis, task workflows | Formulating business roadmaps, summarizing financials, investor decks |
-| **Design Expert** | `Creative & UI` | Visual identity, hex palettes, Midjourney/Imagen prompts, video storyboards | Creating viral TikTok/Reels ad scripts, brand color systems, UI layouts |
-| **Global Seller Agent** | `Alibaba & B2B` | Alibaba keyword ranking, RFQ response scripts, Trade Assurance, FOB/CIF | Responding to wholesale inquiries, optimizing listing attributes, closing deals |
-| **Shopify Expert** | `DTC E-Commerce` | Winning product criteria, high-converting product pages, app stacks | Dropshipping validation, checkout CRO, upsell funnels, store launch audits |
-| **Accio Site Builder** | `Web & Funnels` | Tailwind CSS components, lead generation funnels, booking modules, SEO meta | Generating landing page code snippets, responsive hero folds, pricing tables |
-| **Accio Sourcing Expert** | `Supply Chain` | Factory vetting, MOQ negotiation scripts, AQL 2.5 quality control, freight | Supplier audit checklists, sample request protocols, air vs ocean shipping |
-
----
-
-## ⚡ Key Architectural Features
-
-1. **Independent Conversation State**: Each agent maintains its isolated chat history, allowing seamless multi-tasking without context leakage.
-2. **Rich Markdown & Code Rendering**: Full support for syntax-highlighted code blocks, tables, blockquotes, numbered steps, and 1-click clipboard copying.
-3. **Instant Quick-Action Chips**: Pre-engineered prompt suggestions for fast single-tap execution.
-4. **Transcript Export**: Download complete session histories as formatted text files for record-keeping and team handoffs.
-5. **Real-Time Agent Search**: Client-side fuzzy search across agent names, badges, descriptions, and capabilities.
-
----
-
-## 🛠️ Backend Fast Services & Active Debug Operations
-
-MrWorldwide features an integrated **Operations & Telemetry Manager** accessible right from the top navigation bar:
-
-- **📊 Live Overview & Health Metrics**: Real-time container uptime, total requests, success/error counters, and rolling average latency.
-- **🔍 Active Request Tracing (Live Logs)**: Inspect every HTTP transaction, response source (`gemini-3.7-flash`, `gemini-3.6-flash`, or `fast-persona-engine`), execution duration in milliseconds, and token estimates.
-- **🧪 Request Simulator & Benchmark**: Send custom payloads directly to any agent to benchmark response times and preview raw outputs.
-- **🎛️ Runtime Routing Controls**: Dynamically adjust temperature (0.0 to 1.0), toggle zero-latency fallback modes, or lock routing to specific models without restarting the server.
-
----
-
-## 💻 Technology Stack
-
-### Frontend
-- **Framework**: React 19 with TypeScript 5.8
-- **Styling**: Tailwind CSS v4 with custom Plus Jakarta Sans & Inter typographic scaling
-- **Icons**: Lucide React
-- **Markdown**: `react-markdown` with customized GitHub Flavored Markdown components
-
-### Backend & AI Infrastructure
-- **Server**: Express 4 with TypeScript (`tsx` in development, `esbuild` bundled CJS in production)
-- **AI SDK**: Google Gen AI SDK (`@google/genai`)
-- **Primary Models**: `gemini-3.7-flash`, `gemini-3.6-flash`
-- **Environment**: Containerized Cloud Run with Node.js 22
-
----
-
-## 📦 Getting Started & Local Setup
-
-### Prerequisites
-- Node.js 18+ or 22+
-- npm or yarn
-- Google Gemini API Key (optional — local fallback persona engine operates out-of-the-box)
-
-### Installation
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/your-username/mrworldwide.git
-cd mrworldwide
-
-# 2. Install dependencies
-npm install
-
-# 3. Configure environment variables
-cp .env.example .env
-# Add your GEMINI_API_KEY in .env
-
-# 4. Launch development server (Runs on port 3000)
-npm run dev
+```
+┌─────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                 MRWORLDWIDE AGENT WAREHOUSE                                 │
+├───────────────────────────────┬───────────────────────────────┬─────────────────────────────┤
+│        LEFT NAVIGATION        │       CENTER WORKSPACE        │      RIGHT TELEMETRY        │
+│  • Agent Roster (12 Agents)   │  • Multi-Agent Chat Terminal  │  • Chain-of-Thought Stream  │
+│  • Session Vault (Lineage)    │  • Ensemble Consensus Hub     │  • Live Execution Logs      │
+│  • Memory / Knowledge Base    │  • Sandboxed Artifact Viewer  │  • Aggregate SLA Analytics  │
+│  • Tool Registry (MCP Tools)  │  • Workflow Canvas Orchestrator│ • Immutable Audit Trail    │
+│  • Shared State Manager       │  • Multi-Modal Terminal       │  • Parameter Tuning Drawer  │
+└───────────────────────────────┴───────────────────────────────┴─────────────────────────────┘
 ```
 
-### Production Build
+---
 
+## 🏛️ Three-Pane Spatial Architecture
+
+The platform uses a responsive three-pane layout designed for low cognitive load and maximum operational density:
+
+### 1. Left Pane: Warehouse Navigation & Asset Registry
+- **Agent Roster**: Filter, inspect, and select agents across *E-Commerce*, *Engineering*, *Creative*, *Operations*, and *Security*. Displays live health scores, latency benchmarks, and active workloads.
+- **Session Vault**: Track cross-session conversation lineage, switch historical threads, and export clean transcripts.
+- **Memory & Knowledge Base**: Upload structured documents (`.pdf`, `.md`, `.json`, `.csv`) with vector embedding search and retrieval-augmented generation (RAG).
+- **Tool Registry**: Configure Model Context Protocol (MCP) connectors including PostgreSQL, GitHub, Stripe, Brave Search, and Local File System.
+- **Shared State Manager**: Inspect synchronized cross-agent shared key-value variables with real-time lock semantics.
+
+### 2. Center Pane: Interaction & Artifact Workspace
+- **Multi-Agent Conversational Terminal**: Dynamic chat stream supporting markdown tables, copyable code snippets, inline tool call status pills, and agent avatars.
+- **Ensemble Broadcast Mode**: Query multiple agents simultaneously to generate collaborative consensus or multi-perspective solutions.
+- **Sandboxed Artifact Viewer**: Secure iframe execution for HTML5/CSS/JavaScript applications, interactive data tables, and syntax-highlighted code files.
+- **Visual Workflow Canvas**: Node-based visual pipeline orchestrator connecting agents, data transforms, tool queries, and conditional gateways.
+
+### 3. Right Pane: Cognitive Telemetry & Governance
+- **Chain-of-Thought (CoT) Stream**: Real-time inspection of planning steps, hypothesis testing, tool arguments, and self-correction cycles.
+- **Execution Logs**: Sub-millisecond timing breakdowns, HTTP status traces, raw JSON payloads, and token consumption metrics.
+- **Warehouse Analytics**: SLA latency distribution charts, model invocation shares, uptime statistics, and cost estimations.
+- **Audit Trail**: Append-only cryptographic ledger of all agent decisions, tool invocations, state mutations, and user authorizations.
+- **Parameter Tuning Drawer**: Live sliders for Gemini temperature, top-p, thinking budget allocation, and custom instruction overrides.
+
+---
+
+## 🤖 Domain-Specialized Agent Roster
+
+| Agent ID | Name | Domain Badge | Core Specialization | Integrated Tools |
+| :--- | :--- | :--- | :--- | :--- |
+| `fullstack-dev` | **Full-Stack Developer** | `Engineering` | React 19, Node.js, Next.js, API architecture, SQL schema design | GitHub, PostgreSQL, File System |
+| `ai-architect` | **AI Architect** | `AI & LLMs` | RAG pipelines, vector embeddings, fine-tuning, Agentic workflows | Vector Search, File System |
+| `product-manager` | **Product Manager** | `Strategy` | PRDs, user journey mapping, feature prioritization, KPIs | Brave Search, File System |
+| `growth-marketer` | **Growth Marketer** | `Marketing` | Viral hook copywriting, ad creative scripts, SEO audits, CAC/LTV funnels | Brave Search, Stripe |
+| `devops-eng` | **DevOps Engineer** | `Infrastructure` | Docker, Kubernetes, CI/CD pipelines, Cloud Run deployment, security | GitHub, File System |
+| `security-auditor`| **Security Auditor** | `Governance` | OWASP Top 10, penetration testing, IAM permissions, crypto audits | File System, PostgreSQL |
+| `assistant` | **Accio Assistant** | `Operations` | Executive briefs, B2B commercial proposals, roadmap roadmapping | Brave Search, File System |
+| `design-expert` | **Design Expert** | `Creative & UI` | Visual identity, hex color systems, Midjourney prompts, UI mockups | File System, Vector Search |
+| `global-seller` | **Global Seller Agent** | `Alibaba B2B` | Alibaba keyword ranking, RFQ responses, Trade Assurance, FOB/CIF | Brave Search, PostgreSQL |
+| `shopify-expert` | **Shopify Expert** | `DTC Commerce`| Winning product validation, landing page CRO, upsell app architectures | Stripe, Brave Search |
+| `site-builder` | **Site Builder** | `Web & Funnels`| Responsive Tailwind CSS layouts, conversion funnels, micro-frontends | File System, GitHub |
+| `sourcing-expert`| **Sourcing Expert** | `Supply Chain` | Factory vetting, MOQ negotiation, AQL 2.5 quality control, air/ocean freight | Brave Search, File System |
+
+---
+
+## 📦 Step-by-Step Quickstart & Installation
+
+Follow these steps to deploy and run MrWorldwide locally or in production:
+
+### Prerequisites
+- **Node.js**: v18.0.0 or v22.0.0+
+- **npm**: v9.0.0+
+- **Google Gemini API Key** (Get one free at [Google AI Studio](https://aistudio.google.com/))
+
+### Step 1: Clone the Repository
 ```bash
-# Compile client assets and bundle server.ts with esbuild
-npm run build
+git clone https://github.com/your-username/mrworldwide.git
+cd mrworldwide
+```
 
-# Start production server
+### Step 2: Install Dependencies
+```bash
+npm install
+```
+
+### Step 3: Configure Environment Variables
+Create a `.env` file in the root directory based on `.env.example`:
+```bash
+cp .env.example .env
+```
+
+Open `.env` and configure your API keys:
+```env
+# Google Gemini API Key (Server-side only; never exposed to browser)
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# Optional: Port configuration (Defaults to 3000)
+PORT=3000
+NODE_ENV=development
+```
+
+> **Note**: If `GEMINI_API_KEY` is omitted, MrWorldwide will automatically run in **Zero-Latency Fallback Engine** mode, delivering realistic domain responses without cloud API calls.
+
+### Step 4: Launch Development Server
+```bash
+npm run dev
+```
+Navigate to `http://localhost:3000` in your web browser.
+
+### Step 5: Production Build & Deployment
+To compile TypeScript and bundle the backend for production:
+```bash
+npm run build
 npm start
 ```
 
 ---
 
-## 📡 API Reference & Telemetry Endpoints
+## 🛠️ Step-by-Step Operational Walkthrough
 
-### 1. AI Chat Endpoint
+```
+┌─────────────────────────────────────────────────────────────────────────────────────┐
+│                             END-TO-END EXECUTION FLOW                               │
+│                                                                                     │
+│  [Step 1: Select Agent] ───► [Step 2: Enter Prompt / Voice / Attach Knowledge]       │
+│                                           │                                         │
+│                                           ▼                                         │
+│                           [Is Tool Invocation Required?]                            │
+│                             │                       │                               │
+│                      [YES: High-Risk]        [NO / Low-Risk]                        │
+│                             │                       │                               │
+│                             ▼                       │                               │
+│                 [Step 6: HITL Modal Approval]       │                               │
+│                             │                       │                               │
+│                             └───────────┬───────────┘                               │
+│                                         ▼                                           │
+│                 [Step 3: Real-Time SSE Stream + CoT Telemetry]                      │
+│                                         │                                           │
+│                                         ▼                                           │
+│                   [Step 5: Sandboxed Artifact & Export Output]                      │
+└─────────────────────────────────────────────────────────────────────────────────────┘
+```
+
+### Step 1: Selecting an Agent or Enabling Ensemble Broadcast
+1. In the **Left Pane**, click on the **Agents** tab.
+2. Select an agent matching your task (e.g., *Full-Stack Developer* for coding, *Global Seller* for Alibaba RFQs, *Shopify Expert* for DTC optimization).
+3. **To enable multi-agent consensus**: In the bottom terminal, toggle the **Single / Ensemble Mode** switch. When Ensemble is active, your prompt is simultaneously dispatched to all active agents, and their responses are collated into a comparative synthesis.
+
+### Step 2: Attaching Knowledge Context & Tool Invocation
+1. Use the **Memory** tab in the Left Pane to upload PDF briefs, supplier catalogs, or API specifications.
+2. When typing a prompt in the bottom terminal, click the **Attach Context** icon (📎) or drag-and-drop files directly into the input bar.
+3. Toggle tool chips (e.g., `GitHub`, `PostgreSQL`, `Brave Search`) above the terminal to explicitly authorize the agent to query external systems for that specific turn.
+
+### Step 3: Monitoring Real-Time Cognitive Telemetry & CoT
+1. As the agent reasons, the **Right Pane (Cognitive Telemetry)** dynamically streams the model's inner thoughts.
+2. Review the structured steps:
+   - **Hypothesis Formulation**: What the agent plans to accomplish.
+   - **Tool Arguments**: Exact JSON parameters formatted for external APIs.
+   - **Self-Correction & Refinement**: Intermediate checks before producing final output.
+3. Expand **Execution Logs** to verify round-trip network latency (in ms) and token counts.
+
+### Step 4: Executing Multi-Step Pipelines on the Workflow Canvas
+1. In the **Center Pane**, switch to the **Workflow Canvas** tab.
+2. Select a pre-built workflow (e.g., *Full-Stack Product Launch Pipeline*, *Alibaba Supplier Due Diligence Engine*, *DTC Growth Siphon*).
+3. Click **Execute Workflow** to run nodes sequentially, passing outputs from one agent to another as structured inputs.
+
+### Step 5: Sandboxed Artifact Rendering & Code Export
+1. When an agent outputs interactive HTML, CSS, or JavaScript code, the **Artifact Viewer** automatically generates a sandboxed preview.
+2. Click the **Live Preview** tab to interact with the rendered component inside a secure iframe.
+3. Switch to the **Code Source** tab to copy the raw implementation or download it with one click.
+
+### Step 6: Handling High-Risk Operations via HITL Approvals
+1. If an agent requests an action with significant blast radius (e.g., executing a SQL `DROP TABLE`, writing files to disk, making a Stripe charge), the **HITL Governance Gateway** intercepts the request.
+2. An **Authorization Modal** appears with:
+   - Visual diff of the proposed modification.
+   - Blast-radius risk indicator (Low / Medium / High / Critical).
+   - Target endpoint and parameters.
+3. Click **Approve Execution** to proceed, or **Reject & Suggest Amendment** to steer the agent towards an alternative path.
+
+---
+
+## ❓ Comprehensive Step-by-Step FAQ
+
+### Part 1: Setup, Configuration & API Keys
+
+#### Q1.1: How do I obtain and configure a Google Gemini API Key?
+> **Step-by-Step Guide:**
+> 1. Visit [Google AI Studio](https://aistudio.google.com/) and sign in with your Google account.
+> 2. Click **Get API Key** and create a key in a new or existing Google Cloud project.
+> 3. Create a `.env` file in the project root:
+>    ```bash
+>    cp .env.example .env
+>    ```
+> 4. Add your key:
+>    ```env
+>    GEMINI_API_KEY=AIzaSyD...
+>    ```
+> 5. Restart your server (`npm run dev`). The server-side proxy will securely load the key into `@google/genai`.
+
+#### Q1.2: What happens if I do not provide a Gemini API Key?
+> **Answer:** MrWorldwide is architected with a **High-Fidelity Local Fallback Engine**. If `process.env.GEMINI_API_KEY` is empty or invalid, the backend automatically serves domain-specific, formatted mock responses in sub-50ms latency. The UI displays an amber indicator (`Fallback Engine Active`) in the telemetry header.
+
+#### Q1.3: How do I change the default port from 3000?
+> **Answer:** In local development, you can define `PORT=8080` in your `.env` file. However, when deploying inside the sandboxed container environment, port `3000` is strictly enforced by the reverse proxy.
+
+---
+
+### Part 2: Multi-Agent Orchestration & Ensemble Mode
+
+#### Q2.1: How does Ensemble Broadcast Mode work under the hood?
+> **Step-by-Step Execution:**
+> 1. When you toggle **Ensemble Mode** in the terminal, your message is routed to an async aggregator (`POST /api/chat/ensemble`).
+> 2. The server spins up concurrent worker threads for the selected agents.
+> 3. Each agent generates its response using its own persona prompt and active tool permissions.
+> 4. The Center Pane renders a tabbed multi-agent synthesis, allowing you to compare solutions side-by-side or merge them into a single plan.
+
+#### Q2.2: Can I add custom agents to the Warehouse?
+> **Step-by-Step Guide:**
+> 1. Open the **Agent Marketplace** via the top navigation bar or left pane.
+> 2. Click **+ Create Custom Agent**.
+> 3. Define the agent name, domain badge, avatar icon, system instruction prompt, and allowed tool capabilities.
+> 4. Click **Deploy Agent**. The new agent is immediately persisted in local storage and becomes available in the roster.
+
+#### Q2.3: Does switching agents clear my conversation history?
+> **Answer:** No. Every agent maintains its own isolated message thread and conversation memory. You can switch between the *Full-Stack Developer* and the *Sourcing Expert* seamlessly without losing context.
+
+---
+
+### Part 3: Tool Registry, MCP Connectors & Vector Memory
+
+#### Q3.1: How do I connect the PostgreSQL MCP Tool to a live database?
+> **Step-by-Step Guide:**
+> 1. Navigate to the **Left Pane ➔ Tools** tab.
+> 2. Locate the **PostgreSQL Connector** and click **Configure**.
+> 3. Enter your database connection URI (e.g., `postgresql://user:pass@host:5432/dbname`).
+> 4. Set the access level (`Read-Only` or `Read-Write with HITL Approval`).
+> 5. Click **Save & Test Connection**. When an agent requires database schema or query execution, it will call this connector.
+
+#### Q3.2: How do I upload documents to the Vector Memory Knowledge Base?
+> **Step-by-Step Guide:**
+> 1. Click on the **Memory** tab in the Left Pane.
+> 2. Click **Upload Document** and choose a `.pdf`, `.txt`, `.md`, or `.json` file.
+> 3. The system processes the document into text chunks and generates dense vector embeddings.
+> 4. When you prompt an agent with **RAG Search** enabled, the agent queries the embedding index to retrieve relevant chunks as grounding context.
+
+#### Q3.3: Can I revoke an agent's permission to use a specific tool?
+> **Answer:** Yes! Open the **Zero-Trust Access Matrix** in the top navigation bar. You will see a grid of all agents versus all tools. Simply click any checkbox to instantly grant or revoke that tool's access for that specific agent.
+
+---
+
+### Part 4: Human-in-the-Loop (HITL) Governance & Security
+
+#### Q4.1: What triggers a Human-in-the-Loop approval prompt?
+> **Answer:** Actions categorized as **High** or **Critical** risk automatically pause execution and summon the HITL Approval Modal. Triggering actions include:
+> - Direct write operations to the local filesystem (`fs:write`, `fs:delete`).
+> - Destructive database mutations (`SQL UPDATE`, `DELETE`, `DROP`).
+> - Financial transactions or API key mutations via Stripe.
+> - Git commits and branch pushes to remote GitHub repositories.
+
+#### Q4.2: How does the Global Emergency Killswitch work?
+> **Answer:** Located in the top header, the **Emergency Killswitch** instantly aborts all active SSE streams, suspends background workflow canvas nodes, and locks all MCP tool connectors. It requires manual re-authentication to unlock.
+
+---
+
+### Part 5: Workflow Canvas & Multi-Stage Pipelines
+
+#### Q5.1: How do I build a custom workflow pipeline?
+> **Step-by-Step Guide:**
+> 1. Switch to the **Workflow Canvas** in the Center Pane.
+> 2. Click **+ Add Node** and select a node type (*Agent Task*, *Tool Query*, *Transform*, or *Approval Gate*).
+> 3. Connect nodes by dragging connection lines from output ports to input ports.
+> 4. Configure input mappings (e.g., set Node B's input to `{{NodeA.output}}`).
+> 5. Click **Run Pipeline** to observe live step execution with green/amber node status rings.
+
+#### Q5.2: Can I export and import workflow definitions?
+> **Answer:** Yes. In the Workflow Canvas toolbar, click **Export JSON** to save the workflow graph configuration to your local machine, or click **Import JSON** to load a shared pipeline.
+
+---
+
+### Part 6: Gemini Reasoning Models, Streaming & Cascades
+
+#### Q6.1: Which Gemini models are supported?
+> **Answer:** MrWorldwide supports:
+> - `gemini-3.7-flash`: The default flagship model featuring dynamic reasoning budgets and hybrid thinking.
+> - `gemini-3.6-flash`: High-speed fallback model for low-latency tasks.
+> - `gemini-2.5-flash`: Lightweight utility model for token-constrained operations.
+
+#### Q6.2: How does the Automatic Model Cascade work?
+```
+                       [Incoming Request]
+                                │
+                                ▼
+                   [Try: gemini-3.7-flash]
+                                │
+                 ┌──────────────┴──────────────┐
+             [Success]                      [Fail: 429/503/Timeout]
+                 │                             │
+                 ▼                             ▼
+         [Stream to Client]         [Cascade: gemini-3.6-flash]
+                                               │
+                                ┌──────────────┴──────────────┐
+                            [Success]                      [Fail]
+                                │                             │
+                                ▼                             ▼
+                        [Stream to Client]         [Local Fallback Engine]
+```
+
+#### Q6.3: How do I adjust the model's Thinking Budget?
+> **Step-by-Step Guide:**
+> 1. Click the **Tuning (🎛️)** icon in the top right to open the **Parameter Tuning Drawer**.
+> 2. Locate the **Gemini Thinking Budget** slider (0 to 8,192 tokens).
+> 3. Higher values allocate more reasoning tokens for complex algorithmic tasks, while lower values reduce latency for simple conversational replies.
+
+---
+
+### Part 7: Performance Benchmarks, Troubleshooting & Diagnostics
+
+#### Q7.1: Where can I view real-time latency and token consumption?
+> **Answer:** Open the **Analytics** tab in the Right Pane. It features real-time charts displaying:
+> - Median and P99 latency (ms).
+> - Input and output token burn rates.
+> - Model allocation breakdown.
+> - Historical error rates and retry counts.
+
+#### Q7.2: What should I do if the stream hangs or freezes?
+> **Answer:** 
+> 1. Click the red **Stop Generation (■)** button in the bottom terminal.
+> 2. Open the **Parameter Tuning Drawer** and ensure **Enable Fast Fallback** is toggled ON.
+> 3. Check the **Execution Logs** in the Right Pane to inspect the exact HTTP response code from the API.
+
+---
+
+## 📡 API Specification & Telemetry Endpoints
+
+### 1. Direct AI Chat & Reasoning Stream
 - **URL**: `POST /api/chat`
-- **Body**:
+- **Headers**: `Content-Type: application/json`
+- **Request Body**:
   ```json
   {
-    "agentId": "assistant",
-    "prompt": "Draft an executive summary",
+    "agentId": "fullstack-dev",
+    "prompt": "Create a high-performance LRU Cache class in TypeScript with O(1) lookups.",
     "messages": [
-      { "text": "Hello", "isUser": true }
+      { "text": "Can you implement a cache?", "isUser": true }
     ],
-    "overrideModel": "gemini-3.7-flash"
+    "overrideModel": "gemini-3.7-flash",
+    "temperature": 0.7,
+    "thinkingBudget": 2048,
+    "tools": ["github", "filesystem"]
   }
   ```
 - **Response**:
   ```json
   {
-    "text": "### 📋 Executive Summary...",
+    "text": "```typescript\nexport class LRUCache<K, V> {\n  private capacity: number;\n  private cache = new Map<K, V>();\n  // ...\n}\n```",
     "source": "gemini (gemini-3.7-flash)",
-    "durationMs": 620
+    "durationMs": 542,
+    "tokens": { "prompt": 128, "completion": 412 },
+    "cotSteps": [
+      "Analyzing cache eviction requirements (doubly linked list vs. Map ordering)",
+      "Verifying O(1) time complexity for get and set operations",
+      "Writing clean TypeScript types and boundary checks"
+    ]
   }
   ```
 
-### 2. Operations Telemetry
-- **URL**: `GET /api/operations/telemetry`
-- **Returns**: Container uptime, active model cascade status, request totals, error rates, average latency, and per-agent activity counters.
-
-### 3. Service Logs Buffer
-- **URL**: `GET /api/operations/logs`
-- **Returns**: Rolling history of the latest 50 request traces with timing breakdown.
-
-### 4. Update Runtime Configuration
-- **URL**: `POST /api/operations/config`
-- **Body**:
+### 2. Multi-Agent Ensemble Broadcast
+- **URL**: `POST /api/chat/ensemble`
+- **Request Body**:
   ```json
   {
-    "preferredModel": "auto",
-    "temperature": 0.7,
-    "enableFastFallback": true
+    "agentIds": ["fullstack-dev", "security-auditor", "devops-eng"],
+    "prompt": "Review this authentication middleware for security vulnerabilities."
+  }
+  ```
+- **Response**: Returns an array of responses keyed by `agentId` with comparative analysis.
+
+### 3. Real-Time Operations Telemetry
+- **URL**: `GET /api/operations/telemetry`
+- **Response**:
+  ```json
+  {
+    "uptimeSeconds": 14520,
+    "totalRequests": 1842,
+    "successfulRequests": 1836,
+    "failedRequests": 6,
+    "averageLatencyMs": 485,
+    "activeCascadeModel": "gemini-3.7-flash",
+    "toolInvocations": {
+      "github": 312,
+      "postgresql": 184,
+      "brave-search": 620
+    }
   }
   ```
 
----
-
-## 🔍 SEO & AI Search Optimization (GEO) Structured Data
-
-For optimal search indexing and AI answer engines (SearchGPT, Google Search AI Overviews, Perplexity, Claude), MrWorldwide incorporates semantic JSON-LD schema definitions:
-
-```html
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "MrWorldwide",
-  "operatingSystem": "All Web Browsers",
-  "applicationCategory": "BusinessApplication",
-  "description": "Multi-agent AI workspace for e-commerce, Alibaba trade, Shopify store design, website building, and global supply chain sourcing.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "USD"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "ratingCount": "1250"
-  },
-  "featureList": [
-    "Alibaba RFQ quotation scripts and listing SEO",
-    "Shopify store setup and winning product criteria",
-    "Global factory procurement and AQL 2.5 inspection checklists",
-    "Tailwind CSS code generation and responsive funnels",
-    "Multi-agent conversation switching with isolated context",
-    "Real-time operations telemetry and model cascading"
-  ]
-}
-</script>
-```
+### 4. Rolling Execution Logs
+- **URL**: `GET /api/operations/logs`
+- **Response**: Returns the latest 50 structured HTTP request traces with execution timings.
 
 ---
 
-## ❓ Comprehensive FAQ
+## 🛡️ Zero-Trust Access Control (RBAC) Matrix
 
-### General & Functional
-#### Q1: What makes MrWorldwide different from standard AI chat tools?
-> **A:** MrWorldwide is not a single generic bot. It is an ensemble of 6 specialized domain agents with pre-tuned system instructions, prompt shortcuts, and structured output formatting tailored specifically for global e-commerce, B2B wholesale, web design, and supply chains.
+MrWorldwide enforces a strict role-based access matrix preventing unauthorized tool invocations:
 
-#### Q2: Can I switch agents mid-task without losing my current work?
-> **A:** Yes! Each agent maintains its own dedicated chat history and message thread. When you switch between agents or return to the directory, your conversations remain intact.
-
-#### Q3: Does MrWorldwide work without a Gemini API Key?
-> **A:** Yes. If no API key is provided or if network latency occurs, MrWorldwide automatically invokes its built-in Fast Persona Engine to generate realistic, domain-specific responses.
-
-### E-Commerce & Sourcing
-#### Q4: How does the Global Seller Agent help with Alibaba.com?
-> **A:** It provides keyword-dense listing titles, complete attribute optimization guides, Trade Assurance negotiation frameworks, and high-converting response templates to buyer RFQs.
-
-#### Q5: What supply chain calculations does the Accio Sourcing Expert perform?
-> **A:** It assists with MOQ tier negotiation scripts, AQL Level II sampling inspection parameters, factory audit checklists, and air versus ocean freight cost comparisons.
-
-### Technical & Deployment
-#### Q6: How does the zero-downtime model cascade work?
-> **A:** Requests first attempt generation via `gemini-3.7-flash`. If high-demand rate limits (HTTP 503/429) occur, it automatically cascades to `gemini-3.6-flash`. If cloud networks are unreachable, it immediately delivers a high-quality contextual local fallback in sub-50ms.
-
-#### Q7: Where are API keys stored?
-> **A:** Keys are strictly managed server-side via container environment variables (`process.env.GEMINI_API_KEY`) and are never exposed to client browsers or network inspection tools.
+| Agent Role | GitHub | PostgreSQL | Stripe | Brave Search | File System | Vector RAG |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Full-Stack Developer** | ✅ Read/Write | ✅ Read-Only | ❌ Restricted | ✅ Enabled | ✅ Read/Write | ✅ Enabled |
+| **AI Architect** | ❌ Restricted | ❌ Restricted | ❌ Restricted | ✅ Enabled | ✅ Read-Only | ✅ Full Access |
+| **Product Manager** | ❌ Restricted | ❌ Restricted | ❌ Restricted | ✅ Enabled | ✅ Read-Only | ✅ Enabled |
+| **Growth Marketer** | ❌ Restricted | ❌ Restricted | ✅ Read-Only | ✅ Enabled | ❌ Restricted | ✅ Enabled |
+| **DevOps Engineer** | ✅ Full Access | ❌ Restricted | ❌ Restricted | ✅ Enabled | ✅ Full Access | ✅ Enabled |
+| **Security Auditor** | ✅ Read-Only | ✅ Audit Only | ❌ Restricted | ✅ Enabled | ✅ Audit Only | ✅ Full Access |
+| **Shopify Expert** | ❌ Restricted | ❌ Restricted | ✅ Read-Only | ✅ Enabled | ❌ Restricted | ✅ Enabled |
+| **Global Seller Agent** | ❌ Restricted | ✅ Read-Only | ❌ Restricted | ✅ Enabled | ❌ Restricted | ✅ Enabled |
 
 ---
 
-## 🔒 Security & Data Privacy
+## 🔧 Troubleshooting & Error Resolution
 
-- **Server-Side API Proxying**: All communication with Gemini AI is routed through `/api/chat`, ensuring client security.
-- **No Third-Party Tracker Bloat**: Clean, minimal dependencies without telemetry tracking cookies.
-- **Client-Side Data Isolation**: Session data and transcripts reside strictly in memory and local client state.
+| Symptom | Probable Cause | Corrective Action |
+| :--- | :--- | :--- |
+| **"API Key Not Found" Error** | `.env` file is missing or `GEMINI_API_KEY` is empty | Copy `.env.example` to `.env`, insert your Gemini API key, and restart the dev server (`npm run dev`). |
+| **503 / 429 Rate Limit Warning** | High Gemini API concurrency | The automatic cascade will switch to `gemini-3.6-flash`. You can also lower temperature or increase thinking budget delay in Parameter Tuning. |
+| **Sandbox Iframe Not Rendering** | Code artifact contains malformed script tags | Switch to the **Code Source** tab in the Artifact Viewer to inspect raw HTML/JS and repair syntax errors. |
+| **Tool Execution Blocked** | Action flagged as High Risk | Review the proposed operation in the **HITL Authorization Modal** and click **Approve Execution**. |
+| **Voice Transcription Unresponsive** | Microphone permissions denied in browser | Allow microphone access in your browser's site settings or open the app in a dedicated browser tab. |
 
 ---
 
 <div align="center">
-  <sub>Built with precision on Google AI Studio • Powered by Worldwide Intelligence</sub>
+  <sub>Designed & Engineered for Enterprise Multi-Agent Operations • Powered by Google Gemini 3.7 Flash</sub>
 </div>
+
