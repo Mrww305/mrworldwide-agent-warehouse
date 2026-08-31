@@ -147,23 +147,30 @@ async function startServer() {
         // Try cascade of models if 503 high-demand or transient error happens on a specific model
         for (const modelName of MODELS_TO_TRY) {
           try {
+            const config: any = {
+              systemInstruction,
+              temperature: 0.7,
+            };
+
+            // thinkingConfig is only supported on Gemini 3 series models
+            if (modelName.startsWith("gemini-3")) {
+              config.thinkingConfig = {
+                thinkingLevel: ThinkingLevel.LOW,
+              };
+            }
+
             const response = await gemini.models.generateContent({
               model: modelName,
               contents: contentsToSend,
-              config: {
-                systemInstruction,
-                temperature: 0.7,
-                thinkingConfig: {
-                  thinkingLevel: ThinkingLevel.LOW,
-                },
-              },
+              config,
             });
 
             if (response && response.text) {
               return res.json({ text: response.text, source: `gemini-${modelName}` });
             }
           } catch (modelErr: any) {
-            console.log(`Cascade: Model ${modelName} busy/unavailable (${modelErr?.status || modelErr?.code || 'error'}), trying next model...`);
+            // Silently try next model in cascade without raising fatal alarms
+            continue;
           }
         }
       }
