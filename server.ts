@@ -1,7 +1,7 @@
 import express from "express";
 import path from "path";
 import { createServer as createViteServer } from "vite";
-import { GoogleGenAI } from "@google/genai";
+import { GoogleGenAI, ThinkingLevel } from "@google/genai";
 import dotenv from "dotenv";
 
 dotenv.config();
@@ -48,7 +48,8 @@ You assist with supplier vetting, factory audit checklists, negotiating target u
 Provide structured negotiation scripts, supplier comparison matrices, and supply chain checklists.`,
 };
 
-const MODELS_TO_TRY = ["gemini-3.7-flash", "gemini-3.6-flash"];
+// Fast cascading models in order of preference
+const MODELS_TO_TRY = ["gemini-3.7-flash", "gemini-flash-latest", "gemini-3.1-flash-lite"];
 
 function generateContextualFallback(agentId: string, prompt: string): string {
   const p = prompt.toLowerCase();
@@ -152,6 +153,9 @@ async function startServer() {
               config: {
                 systemInstruction,
                 temperature: 0.7,
+                thinkingConfig: {
+                  thinkingLevel: ThinkingLevel.LOW,
+                },
               },
             });
 
@@ -159,7 +163,7 @@ async function startServer() {
               return res.json({ text: response.text, source: `gemini-${modelName}` });
             }
           } catch (modelErr: any) {
-            console.warn(`Model ${modelName} unavailable or returned error, cascading to next option:`, modelErr?.message || modelErr);
+            console.log(`Cascade: Model ${modelName} busy/unavailable (${modelErr?.status || modelErr?.code || 'error'}), trying next model...`);
           }
         }
       }
